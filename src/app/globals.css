@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf6f7;
+  --foreground: #3a2a2d;
+  --bg: #faf6f7;
+  --bg-elevated: #f3e9eb;
+  --ink: #3a2a2d;
+  --muted-ink: #6b5559;
+  --muted: #9a8186;
+  --border: #e8d6da;
+  --blush: #f4e4e7;
+  --rose: #d4a0a8;
+  --rose-soft: #ecd5d9;
+  --rose-deep: #a86670;
+  --whatsapp: #25d366;
+  --whatsapp-hover: #1ebe57;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+body {
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #f8e9ec 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, #f0e4e8 0%, transparent 50%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 500;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animation-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-300 {
+  animation-delay: 300ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+
+  .group:hover img {
+    transform: none;
+  }
+}

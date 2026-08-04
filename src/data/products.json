@@ -1,0 +1,74 @@
+[
+  {
+    "id": "col-001",
+    "name": "Colar Pétala Dourada",
+    "category": "Colares",
+    "price": 89.9,
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&q=80",
+    "tag": "Novidade",
+    "description": "Colar delicado com pingente em formato de pétala e banho dourado."
+  },
+  {
+    "id": "bri-001",
+    "name": "Brinco Gotinha Cristal",
+    "category": "Brincos",
+    "price": 59.9,
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80",
+    "tag": "Mais Vendido",
+    "description": "Brinco pendente com cristal translúcido e acabamento rose gold."
+  },
+  {
+    "id": "pul-001",
+    "name": "Pulseira Elo Suave",
+    "category": "Pulseiras",
+    "price": 74.9,
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&q=80",
+    "tag": null,
+    "description": "Pulseira de elos finos, leve e ideal para o dia a dia."
+  },
+  {
+    "id": "ane-001",
+    "name": "Anel Solitário Brilho",
+    "category": "Anéis",
+    "price": 49.9,
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80",
+    "tag": "Novidade",
+    "description": "Anel ajustável com pedra central e banho dourado."
+  },
+  {
+    "id": "con-001",
+    "name": "Conjunto Aurora",
+    "category": "Conjuntos",
+    "price": 149.9,
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80",
+    "tag": "Mais Vendido",
+    "description": "Conjunto colar + brinco com pedras claras e brilho suave."
+  },
+  {
+    "id": "col-002",
+    "name": "Colar Corrente Fina",
+    "category": "Colares",
+    "price": 69.9,
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=800&q=80",
+    "tag": null,
+    "description": "Corrente fina versátil, perfeita para combinar em camadas."
+  },
+  {
+    "id": "bri-002",
+    "name": "Brinco Argola Mini",
+    "category": "Brincos",
+    "price": 39.9,
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=800&q=80",
+    "tag": null,
+    "description": "Argola pequena com acabamento polido e toque moderno."
+  },
+  {
+    "id": "pul-002",
+    "name": "Pulseira Charm Flor",
+    "category": "Pulseiras",
+    "price": 84.9,
+    "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=800&q=80",
+    "tag": "Novidade",
+    "description": "Pulseira com pingente floral e detalhes em pedras."
+  }
+]
