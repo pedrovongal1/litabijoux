@@ -26,6 +26,6 @@ export const CATEGORIES: Category[] = [
 ];
 
 /** Substitua pelo WhatsApp real da loja (DDI + DDD + número). */
-export const WHATSAPP_NUMBER = "5511999999999";
+export const WHATSAPP_NUMBER = "5511987564683";
 
 export const STORE_NAME = "Lita Bijoux";
